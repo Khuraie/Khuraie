@@ -300,7 +300,7 @@ def dot_row(key: str, val: str, width: int, t: dict, x: int, y: float, highlight
     )
 
 
-def render_hero(theme_name: str, stats: dict, portrait: dict, synced_date: str) -> str:
+def render_profile(theme_name: str, stats: dict, portrait: dict, synced_date: str) -> str:
     t = THEMES[theme_name]
     rows = portrait[theme_name]
     portrait_svg = render_portrait_lines(rows, t["portrait"], x=27, y_start=59.0, dy=12.2)
@@ -334,18 +334,55 @@ def render_hero(theme_name: str, stats: dict, portrait: dict, synced_date: str) 
         for i, (k, v, hl) in enumerate(tel_rows)
     )
 
+    # 03 // Codebase Footprint bar + 2x4 dot-aligned legend
+    langs = stats["languages"][:8]
+    total_pct = sum(item["pct"] for item in langs) or 100.0
+    bar_x, bar_w, gap = 24.0, 872.0, 3.0
+    usable_w = bar_w - gap * max(0, len(langs) - 1)
+    segments: list[str] = []
+    cx = bar_x
+    for idx, item in enumerate(langs):
+        seg_w = max(6.0, usable_w * (item["pct"] / total_pct))
+        if idx == len(langs) - 1:
+            seg_w = max(4.0, (bar_x + bar_w) - cx)
+        color = t["lang_other"] if item["name"] == "Other" else item["color"]
+        segments.append(
+            f'    <rect x="{cx:.1f}" y="454" width="{seg_w:.1f}" height="10" rx="1.5" fill="{color}"/>'
+        )
+        cx += seg_w + gap
+
+    legend_items: list[str] = []
+    col_w = 226.0
+    for idx, item in enumerate(langs):
+        col = idx % 4
+        row = idx // 4
+        lx = 24.0 + col * col_w
+        ly = 488.0 + row * 22.0
+        color = t["lang_other"] if item["name"] == "Other" else item["color"]
+        name = item["name"]
+        pct_str = f"{item['pct']:.1f}%"
+        dots = "." * max(2, 23 - len(name) - len(pct_str))
+        legend_items.append(
+            f'    <rect x="{lx:.1f}" y="{ly - 8.5:.1f}" width="8" height="8" rx="1.5" fill="{color}"/>\n'
+            f'    <text x="{lx + 15:.1f}" y="{ly:.1f}" class="mono legend" xml:space="preserve">'
+            f'<tspan fill="{t["text"]}">{escape(name)}</tspan>'
+            f'<tspan fill="{t["dim"]}"> {dots} </tspan>'
+            f'<tspan fill="{t["muted"]}">{pct_str}</tspan></text>'
+        )
+
     swatches = "\n".join(
-        f'    <rect x="{744 + i * 24}" y="434" width="18" height="8" rx="1" fill="{c}"/>'
+        f'    <rect x="{772 + i * 24}" y="537" width="18" height="8" rx="1" fill="{c}"/>'
         for i, c in enumerate(t["swatches"])
     )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 456" width="920" height="456" role="img" aria-label="Khuraie — Systems Engineering &amp; Runtime Porting Profile">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 558" width="920" height="558" role="img" aria-label="Khuraie — Systems Engineering &amp; Runtime Porting Profile">
   <defs>
     <style>
       .mono {{ font-family: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; white-space: pre; }}
       .ascii {{ font-size: 11.2px; letter-spacing: 0px; }}
       .wordmark {{ font-size: 10.6px; font-weight: 700; }}
       .spec {{ font-size: 11.6px; }}
+      .legend {{ font-size: 11.6px; }}
       .chrome {{ font-size: 11px; letter-spacing: 0.4px; }}
       .section {{ font-size: 10.5px; font-weight: 700; letter-spacing: 1.4px; }}
       .sub {{ font-size: 11.4px; letter-spacing: 0.2px; }}
@@ -361,22 +398,23 @@ def render_hero(theme_name: str, stats: dict, portrait: dict, synced_date: str) 
       }}
     </style>
     <clipPath id="frame-clip">
-      <rect x="0" y="0" width="920" height="456" rx="6" ry="6"/>
+      <rect x="0" y="0" width="920" height="558" rx="6" ry="6"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#frame-clip)">
     <!-- Base canvas & ASCII bay -->
-    <rect width="920" height="456" fill="{t['bg']}"/>
+    <rect width="920" height="558" fill="{t['bg']}"/>
     <rect x="5" y="34" width="393" height="388" fill="{t['bay_bg']}"/>
 
     <!-- Electric Avatar Cyan leading rail -->
-    <rect x="0" y="0" width="5" height="456" fill="{t['accent']}"/>
+    <rect x="0" y="0" width="5" height="558" fill="{t['accent']}"/>
 
     <!-- Architectural hairline rules -->
     <line x1="5" y1="34" x2="920" y2="34" stroke="{t['rule']}" stroke-width="1"/>
     <line x1="398" y1="34" x2="398" y2="422" stroke="{t['rule']}" stroke-width="1"/>
     <line x1="5" y1="422" x2="920" y2="422" stroke="{t['rule']}" stroke-width="1"/>
+    <line x1="5" y1="524" x2="920" y2="524" stroke="{t['rule']}" stroke-width="1"/>
     <line x1="422" y1="145" x2="896" y2="145" stroke="{t['rule']}" stroke-width="1"/>
     <line x1="422" y1="295" x2="896" y2="295" stroke="{t['rule']}" stroke-width="1"/>
 
@@ -415,87 +453,20 @@ def render_hero(theme_name: str, stats: dict, portrait: dict, synced_date: str) 
 {telemetry_svg}
     </g>
 
+    <!-- Section 03: Codebase Footprint -->
+    <text x="24" y="442" class="mono section" xml:space="preserve"><tspan fill="{t['accent']}">03 //</tspan> <tspan fill="{t['dim']}">CODEBASE FOOTPRINT</tspan></text>
+    <text x="896" y="442" text-anchor="end" class="mono chrome" fill="{t['dim']}">ORIGINAL PUBLIC REPOS</text>
+{chr(10).join(segments)}
+{chr(10).join(legend_items)}
+
     <!-- Bottom status bar -->
-    <text x="22" y="443" class="mono chrome" xml:space="preserve"><tspan fill="{t['accent']}" font-weight="700">❯</tspan> <tspan fill="{t['muted']}">neofetch --khuraie --live</tspan> <tspan fill="{t['accent']}" class="blink">█</tspan></text>
-    <text x="728" y="443" text-anchor="end" class="mono chrome" fill="{t['dim']}">SYNCED {escape(synced_date)}</text>
+    <text x="22" y="545" class="mono chrome" xml:space="preserve"><tspan fill="{t['accent']}" font-weight="700">❯</tspan> <tspan fill="{t['muted']}">neofetch --khuraie --live</tspan> <tspan fill="{t['accent']}" class="blink">█</tspan></text>
+    <text x="756" y="545" text-anchor="end" class="mono chrome" fill="{t['dim']}">SYNCED {escape(synced_date)}</text>
 {swatches}
   </g>
 
   <!-- Crisp outer border -->
-  <rect x="0.5" y="0.5" width="919" height="455" rx="6" ry="6" fill="none" stroke="{t['border']}" stroke-width="1"/>
-</svg>
-"""
-
-
-def render_languages(theme_name: str, stats: dict, synced_date: str) -> str:
-    t = THEMES[theme_name]
-    langs = stats["languages"][:8]
-    total_pct = sum(item["pct"] for item in langs) or 100.0
-
-    bar_x = 24.0
-    bar_w = 872.0
-    gap = 3.0
-    usable_w = bar_w - gap * max(0, len(langs) - 1)
-
-    segments: list[str] = []
-    cx = bar_x
-    for idx, item in enumerate(langs):
-        seg_w = max(6.0, usable_w * (item["pct"] / total_pct))
-        if idx == len(langs) - 1:
-            seg_w = max(4.0, (bar_x + bar_w) - cx)
-        color = t["lang_other"] if item["name"] == "Other" else item["color"]
-        segments.append(
-            f'    <rect x="{cx:.1f}" y="42" width="{seg_w:.1f}" height="10" rx="1.5" fill="{color}"/>'
-        )
-        cx += seg_w + gap
-
-    legend_items: list[str] = []
-    col_w = 226.0
-    for idx, item in enumerate(langs):
-        col = idx % 4
-        row = idx // 4
-        lx = 24.0 + col * col_w
-        ly = 78.0 + row * 23.0
-        color = t["lang_other"] if item["name"] == "Other" else item["color"]
-        name = item["name"]
-        pct_str = f"{item['pct']:.1f}%"
-        dots = "." * max(2, 23 - len(name) - len(pct_str))
-        legend_items.append(
-            f'    <rect x="{lx:.1f}" y="{ly - 8.5:.1f}" width="8" height="8" rx="1.5" fill="{color}"/>\n'
-            f'    <text x="{lx + 15:.1f}" y="{ly:.1f}" class="mono legend" xml:space="preserve">'
-            f'<tspan fill="{t["text"]}">{escape(name)}</tspan>'
-            f'<tspan fill="{t["dim"]}"> {dots} </tspan>'
-            f'<tspan fill="{t["muted"]}">{pct_str}</tspan></text>'
-        )
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 120" width="920" height="120" role="img" aria-label="Khuraie — Codebase Language Footprint">
-  <defs>
-    <style>
-      .mono {{ font-family: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; white-space: pre; }}
-      .section {{ font-size: 10.5px; font-weight: 700; letter-spacing: 1.4px; }}
-      .chrome {{ font-size: 10.5px; letter-spacing: 0.4px; }}
-      .legend {{ font-size: 11.8px; }}
-    </style>
-    <clipPath id="lang-clip">
-      <rect x="0" y="0" width="920" height="120" rx="6" ry="6"/>
-    </clipPath>
-  </defs>
-
-  <g clip-path="url(#lang-clip)">
-    <rect width="920" height="120" fill="{t['bg']}"/>
-    <rect x="0" y="0" width="5" height="120" fill="{t['accent']}"/>
-
-    <text x="24" y="26" class="mono section" xml:space="preserve"><tspan fill="{t['accent']}">03 //</tspan> <tspan fill="{t['dim']}">CODEBASE FOOTPRINT</tspan></text>
-    <text x="896" y="26" text-anchor="end" class="mono chrome" fill="{t['dim']}">ORIGINAL PUBLIC REPOS · {escape(synced_date)}</text>
-
-    <!-- Precision segmented bar -->
-{chr(10).join(segments)}
-
-    <!-- Aligned 2x4 legend -->
-{chr(10).join(legend_items)}
-  </g>
-
-  <rect x="0.5" y="0.5" width="919" height="119" rx="6" ry="6" fill="none" stroke="{t['border']}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="919" height="557" rx="6" ry="6" fill="none" stroke="{t['border']}" stroke-width="1"/>
 </svg>
 """
 
@@ -518,15 +489,12 @@ def main() -> int:
 
     ASSETS.mkdir(parents=True, exist_ok=True)
     for theme in ("dark", "light"):
-        hero_svg = render_hero(theme, stats, portrait, synced_date)
-        langs_svg = render_languages(theme, stats, synced_date)
-        ET.fromstring(hero_svg)
-        ET.fromstring(langs_svg)
-        (ASSETS / f"hero-{theme}.svg").write_text(hero_svg, encoding="utf-8")
-        (ASSETS / f"languages-{theme}.svg").write_text(langs_svg, encoding="utf-8")
+        profile_svg = render_profile(theme, stats, portrait, synced_date)
+        ET.fromstring(profile_svg)
+        (ASSETS / f"profile-{theme}.svg").write_text(profile_svg, encoding="utf-8")
 
     print(
-        f"Generated SVGs ({synced_date}): "
+        f"Generated profile SVGs ({synced_date}): "
         f"{stats['contributions']} contribs, {stats['merged_prs']} merged PRs, "
         f"{stats['public_repos']} public repos ({stats['original_repos']} original)"
     )
