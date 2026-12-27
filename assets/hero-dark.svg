@@ -97,20 +97,20 @@
     <!-- Section 01: Environment -->
     <text x="422" y="164" class="mono section" xml:space="preserve"><tspan fill="#00A5FF">01 //</tspan> <tspan fill="#484F58">ENVIRONMENT</tspan></text>
     <g class="mono spec">
-    <text x="422" y="184.0" xml:space="preserve"><tspan fill="#00A5FF">targets</tspan><tspan fill="#484F58"> ...................... </tspan><tspan fill="#E6EDF3">Android ARM64 · iOS · Win · Linux</tspan></text>
-    <text x="422" y="202.5" xml:space="preserve"><tspan fill="#00A5FF">languages</tspan><tspan fill="#484F58"> ................. </tspan><tspan fill="#E6EDF3">Rust · C# · C/C++ · TS · Kotlin · Py</tspan></text>
-    <text x="422" y="221.0" xml:space="preserve"><tspan fill="#00A5FF">runtimes</tspan><tspan fill="#484F58"> .................... </tspan><tspan fill="#E6EDF3">CoreCLR 11 · SDL3 · MonoMod · egui</tspan></text>
-    <text x="422" y="239.5" xml:space="preserve"><tspan fill="#00A5FF">graphics</tspan><tspan fill="#484F58"> ................. </tspan><tspan fill="#E6EDF3">Vulkan (DXVK) · Metal · GL4ES · FNA3D</tspan></text>
-    <text x="422" y="258.0" xml:space="preserve"><tspan fill="#00A5FF">edge.infra</tspan><tspan fill="#484F58"> ........................ </tspan><tspan fill="#E6EDF3">Cloudflare Workers · D1 · R2</tspan></text>
-    <text x="422" y="276.5" xml:space="preserve"><tspan fill="#00A5FF">flagships</tspan><tspan fill="#484F58"> ................. </tspan><tspan fill="#E6EDF3">BlazingDL · tML-Pocket (Android/iOS)</tspan></text>
+    <text x="422" y="184.0" xml:space="preserve"><tspan fill="#00A5FF">targets</tspan><tspan fill="#484F58"> ..................... </tspan><tspan fill="#E6EDF3">Android ARM64/32 · Windows · Linux</tspan></text>
+    <text x="422" y="202.5" xml:space="preserve"><tspan fill="#00A5FF">languages</tspan><tspan fill="#484F58"> ................. </tspan><tspan fill="#E6EDF3">Rust · C# · C/C++ · Kotlin · TS · JS</tspan></text>
+    <text x="422" y="221.0" xml:space="preserve"><tspan fill="#00A5FF">runtimes</tspan><tspan fill="#484F58"> ................. </tspan><tspan fill="#E6EDF3">.NET / CoreCLR · FNA · MonoMod · egui</tspan></text>
+    <text x="422" y="239.5" xml:space="preserve"><tspan fill="#00A5FF">graphics</tspan><tspan fill="#484F58"> ......................... </tspan><tspan fill="#E6EDF3">Vulkan (DXVK) · GL4ES · FNA3D</tspan></text>
+    <text x="422" y="258.0" xml:space="preserve"><tspan fill="#00A5FF">tooling</tspan><tspan fill="#484F58"> ...................... </tspan><tspan fill="#E6EDF3">Android NDK · CMake · Firefox AMO</tspan></text>
+    <text x="422" y="276.5" xml:space="preserve"><tspan fill="#00A5FF">flagships</tspan><tspan fill="#484F58"> ........... </tspan><tspan fill="#E6EDF3">BlazingDL · tML Preview · dsh-mistral-vibe</tspan></text>
     </g>
 
     <!-- Section 02: Live Telemetry -->
     <text x="422" y="313" class="mono section" xml:space="preserve"><tspan fill="#00A5FF">02 //</tspan> <tspan fill="#484F58">LIVE TELEMETRY</tspan></text>
     <g class="mono spec">
-    <text x="422" y="332.0" xml:space="preserve"><tspan fill="#00A5FF">contributions</tspan><tspan fill="#484F58"> ............................. </tspan><tspan fill="#56C8FF" font-weight="600">686 (past 12 months)</tspan></text>
+    <text x="422" y="332.0" xml:space="preserve"><tspan fill="#00A5FF">contributions</tspan><tspan fill="#484F58"> ............................. </tspan><tspan fill="#56C8FF" font-weight="600">688 (past 12 months)</tspan></text>
     <text x="422" y="351.0" xml:space="preserve"><tspan fill="#00A5FF">merged.prs</tspan><tspan fill="#484F58"> .......................... </tspan><tspan fill="#E6EDF3">90 across 8 upstream repos</tspan></text>
-    <text x="422" y="370.0" xml:space="preserve"><tspan fill="#00A5FF">repositories</tspan><tspan fill="#484F58"> .................. </tspan><tspan fill="#E6EDF3">14 public (6 original · 8 forks)</tspan></text>
+    <text x="422" y="370.0" xml:space="preserve"><tspan fill="#00A5FF">repositories</tspan><tspan fill="#484F58"> .................. </tspan><tspan fill="#E6EDF3">15 public (7 original · 8 forks)</tspan></text>
     <text x="422" y="389.0" xml:space="preserve"><tspan fill="#00A5FF">top.upstream</tspan><tspan fill="#484F58"> ....... </tspan><tspan fill="#E6EDF3">FireworkSky/tML-Pocket-Launcher (255 stars)</tspan></text>
     </g>
 

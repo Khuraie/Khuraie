@@ -188,7 +188,7 @@ def fetch_stats(token: str) -> dict:
     totals: dict[str, int] = {}
     colors: dict[str, str] = {}
     for repo in repos:
-        if repo["isFork"]:
+        if repo["isFork"] or repo["name"].lower() == USERNAME.lower():
             continue
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
@@ -307,12 +307,12 @@ def render_hero(theme_name: str, stats: dict, portrait: dict, synced_date: str) 
     wordmark_svg = render_wordmark(t, x=422, y_start=58.0, dy=12.6)
 
     spec_rows = [
-        ("targets", "Android ARM64 · iOS · Win · Linux", False),
-        ("languages", "Rust · C# · C/C++ · TS · Kotlin · Py", False),
-        ("runtimes", "CoreCLR 11 · SDL3 · MonoMod · egui", False),
-        ("graphics", "Vulkan (DXVK) · Metal · GL4ES · FNA3D", False),
-        ("edge.infra", "Cloudflare Workers · D1 · R2", False),
-        ("flagships", "BlazingDL · tML-Pocket (Android/iOS)", False),
+        ("targets", "Android ARM64/32 · Windows · Linux", False),
+        ("languages", "Rust · C# · C/C++ · Kotlin · TS · JS", False),
+        ("runtimes", ".NET / CoreCLR · FNA · MonoMod · egui", False),
+        ("graphics", "Vulkan (DXVK) · GL4ES · FNA3D", False),
+        ("tooling", "Android NDK · CMake · Firefox AMO", False),
+        ("flagships", "BlazingDL · tML Preview · dsh-mistral-vibe", False),
     ]
     specs_svg = "\n".join(
         dot_row(k, v, 64, t, x=422, y=184.0 + i * 18.5, highlight_val=hl)
