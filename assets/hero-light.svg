@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 456" width="920" height="456" role="img" aria-label="Khuraie — Systems Engineering &amp; Runtime Porting Profile">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; white-space: pre; }
+      .ascii { font-size: 11.2px; letter-spacing: 0px; }
+      .wordmark { font-size: 10.6px; font-weight: 700; }
+      .spec { font-size: 11.6px; }
+      .chrome { font-size: 11px; letter-spacing: 0.4px; }
+      .section { font-size: 10.5px; font-weight: 700; letter-spacing: 1.4px; }
+      .sub { font-size: 11.4px; letter-spacing: 0.2px; }
+      .blink { animation: cursorBlink 1.15s steps(1, end) infinite; }
+      .pulse { animation: dotPulse 2.8s ease-in-out infinite; }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+    <clipPath id="frame-clip">
+      <rect x="0" y="0" width="920" height="456" rx="6" ry="6"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Base canvas & ASCII bay -->
+    <rect width="920" height="456" fill="#FFFFFF"/>
+    <rect x="5" y="34" width="393" height="388" fill="#F6F8FA"/>
+
+    <!-- Electric Avatar Cyan leading rail -->
+    <rect x="0" y="0" width="5" height="456" fill="#0088E8"/>
+
+    <!-- Architectural hairline rules -->
+    <line x1="5" y1="34" x2="920" y2="34" stroke="#E5EAF0" stroke-width="1"/>
+    <line x1="398" y1="34" x2="398" y2="422" stroke="#E5EAF0" stroke-width="1"/>
+    <line x1="5" y1="422" x2="920" y2="422" stroke="#E5EAF0" stroke-width="1"/>
+    <line x1="422" y1="145" x2="896" y2="145" stroke="#E5EAF0" stroke-width="1"/>
+    <line x1="422" y1="295" x2="896" y2="295" stroke="#E5EAF0" stroke-width="1"/>
+
+    <!-- Subtle portrait bay corner reticles -->
+    <path d="M 15 50 L 15 43 L 22 43 M 388 50 L 388 43 L 381 43 M 15 406 L 15 413 L 22 413 M 388 406 L 388 413 L 381 413"
+          fill="none" stroke="#D0D7DE" stroke-width="1"/>
+
+    <!-- Top terminal chrome -->
+    <text x="22" y="21" class="mono chrome" xml:space="preserve"><tspan fill="#0088E8">▸</tspan> <tspan fill="#1F2328" font-weight="700">khuraie@sys</tspan><tspan fill="#8C959F">:</tspan><tspan fill="#0088E8">~/profile</tspan></text>
+    <text x="878" y="21" text-anchor="end" class="mono chrome" fill="#8C959F">SYSTEMS · RUNTIME PORTING · MOBILE GRAPHICS</text>
+    <circle cx="894" cy="17" r="3.5" fill="#0088E8" class="pulse"/>
+
+    <!-- Left pane: custom monochrome + #00A5FF cyan-slash ASCII portrait -->
+    <g class="mono ascii">
+    <text x="27" y="59.0" xml:space="preserve">     <tspan fill="#111827">#</tspan><tspan fill="#475569">%++%++++++++++++++++++++++++++</tspan><tspan fill="#111827">#</tspan>     <tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">/###/////</tspan></text>
+    <text x="27" y="71.2" xml:space="preserve">       <tspan fill="#475569">%</tspan><tspan fill="#64748B">:........:::</tspan><tspan fill="#475569">+++++++++++++++++%%</tspan><tspan fill="#0077D6" class="cyan-glow">/####/##///##</tspan></text>
+    <text x="27" y="83.4" xml:space="preserve">     <tspan fill="#64748B">:.......</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:::......:</tspan><tspan fill="#475569">+++++++++++</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">/#/</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">///###/###/</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan></text>
+    <text x="27" y="95.6" xml:space="preserve">  <tspan fill="#111827">#</tspan><tspan fill="#64748B">::........:::..........::</tspan><tspan fill="#475569">+++</tspan><tspan fill="#64748B">:</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#111827">###@@#</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">/###/</tspan>    </text>
+    <text x="27" y="107.8" xml:space="preserve">   <tspan fill="#475569">%</tspan><tspan fill="#64748B">:.........</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:.......::...</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">/#/</tspan><tspan fill="#111827">#@@@@#@@</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">/#/</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#475569">++++%</tspan>  </text>
+    <text x="27" y="120.0" xml:space="preserve">     <tspan fill="#64748B">:........</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">:.......:.</tspan><tspan fill="#0077D6" class="cyan-glow">/#/</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan>   <tspan fill="#111827">@@</tspan>  <tspan fill="#111827">#</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">/#</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#475569">+++++++++</tspan><tspan fill="#111827">#</tspan> </text>
+    <text x="27" y="132.2" xml:space="preserve">    <tspan fill="#475569">%</tspan><tspan fill="#64748B">.........::.....</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">///</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan>       <tspan fill="#111827">#</tspan><tspan fill="#0077D6" class="cyan-glow">/#/</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">++++++++++</tspan><tspan fill="#111827">#</tspan> </text>
+    <text x="27" y="144.4" xml:space="preserve">  <tspan fill="#475569">%</tspan><tspan fill="#64748B">:::</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">...:..:.:..</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan>        <tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#111827">@</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">::</tspan><tspan fill="#475569">%%</tspan><tspan fill="#64748B">::::</tspan><tspan fill="#475569">+%%%</tspan><tspan fill="#111827">#</tspan>  </text>
+    <text x="27" y="156.6" xml:space="preserve">     <tspan fill="#111827">#</tspan><tspan fill="#64748B">.:....:::</tspan><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan>        <tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">///</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#64748B">...</tspan><tspan fill="#111827">@#</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%++%%+++</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%</tspan>   </text>
+    <text x="27" y="168.8" xml:space="preserve">     <tspan fill="#475569">%%</tspan><tspan fill="#64748B">....</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan> <tspan fill="#111827">##</tspan>     <tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#64748B">....::.</tspan><tspan fill="#111827">##</tspan><tspan fill="#64748B">.</tspan><tspan fill="#475569">%++++++</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">++%</tspan><tspan fill="#111827">##</tspan>  </text>
+    <text x="27" y="181.0" xml:space="preserve">     <tspan fill="#111827">@#</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan>   <tspan fill="#111827">##</tspan> <tspan fill="#111827">#</tspan>  <tspan fill="#0077D6" class="cyan-glow">///</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#64748B">...:</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">.:...</tspan><tspan fill="#111827">##</tspan><tspan fill="#64748B">.:</tspan><tspan fill="#475569">+++++++++</tspan><tspan fill="#111827">#</tspan> <tspan fill="#111827">##@</tspan></text>
+    <text x="27" y="193.2" xml:space="preserve">    <tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan>       <tspan fill="#111827">#</tspan><tspan fill="#0077D6" class="cyan-glow">///</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#64748B">:.:..</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">..::...:</tspan><tspan fill="#111827">@#</tspan><tspan fill="#64748B">.:</tspan><tspan fill="#475569">++++++++</tspan><tspan fill="#111827">##</tspan>    </text>
+    <text x="27" y="205.4" xml:space="preserve"><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">/###/</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan>   <tspan fill="#111827">@@</tspan><tspan fill="#475569">%</tspan><tspan fill="#0077D6" class="cyan-glow">///</tspan><tspan fill="#64748B">...::.:.</tspan><tspan fill="#475569">%%</tspan><tspan fill="#64748B">.....::</tspan><tspan fill="#111827">@@#</tspan><tspan fill="#64748B">.:</tspan><tspan fill="#475569">++++++++</tspan><tspan fill="#111827">#</tspan>     </text>
+    <text x="27" y="217.6" xml:space="preserve"><tspan fill="#0077D6" class="cyan-glow">##/#//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan>  <tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#111827">@@@###</tspan><tspan fill="#64748B">.</tspan><tspan fill="#475569">%%</tspan><tspan fill="#64748B">::</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">......:</tspan><tspan fill="#111827">@@@</tspan><tspan fill="#475569">+%+++++++++</tspan><tspan fill="#111827">#</tspan>     </text>
+    <text x="27" y="229.8" xml:space="preserve"><tspan fill="#0077D6" class="cyan-glow">///###///</tspan><tspan fill="#64748B">.</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">##</tspan><tspan fill="#475569">%%</tspan><tspan fill="#111827">#@@@###</tspan><tspan fill="#64748B">::::</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">#@@@</tspan><tspan fill="#475569">%+%%++++</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">++%</tspan><tspan fill="#111827">@</tspan>     </text>
+    <text x="27" y="242.0" xml:space="preserve"><tspan fill="#0077D6" class="cyan-glow">/###/</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">:::</tspan><tspan fill="#111827">##</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">...::.:</tspan><tspan fill="#111827">##@@##@@@@@@#</tspan><tspan fill="#64748B">.</tspan><tspan fill="#475569">%+%%++%</tspan><tspan fill="#111827">##</tspan><tspan fill="#475569">+</tspan><tspan fill="#111827">#</tspan>       </text>
+    <text x="27" y="254.2" xml:space="preserve"><tspan fill="#0077D6" class="cyan-glow">//</tspan><tspan fill="#0098F0" class="cyan-glow">/</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">...:</tspan><tspan fill="#475569">%%%%</tspan><tspan fill="#111827">##</tspan><tspan fill="#64748B">..:......</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:::</tspan><tspan fill="#111827">##</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%%</tspan><tspan fill="#111827">#@</tspan>  <tspan fill="#111827">@</tspan>       </text>
+    <text x="27" y="266.4" xml:space="preserve">  <tspan fill="#111827">##</tspan><tspan fill="#64748B">::::...</tspan><tspan fill="#475569">%%+</tspan><tspan fill="#111827">##</tspan><tspan fill="#64748B">.</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">::...</tspan><tspan fill="#111827">###@#</tspan><tspan fill="#64748B">:.:...:</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">.</tspan><tspan fill="#475569">%%</tspan><tspan fill="#111827">#</tspan>            </text>
+    <text x="27" y="278.6" xml:space="preserve">  <tspan fill="#111827">##</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:.....:</tspan><tspan fill="#475569">%+%</tspan><tspan fill="#111827">@#</tspan><tspan fill="#475569">%%</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%%%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%+</tspan><tspan fill="#111827">##</tspan><tspan fill="#64748B">.</tspan><tspan fill="#475569">%%</tspan><tspan fill="#64748B">:....:..:</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:</tspan><tspan fill="#111827">#</tspan>       </text>
+    <text x="27" y="290.8" xml:space="preserve">   <tspan fill="#111827">#</tspan><tspan fill="#64748B">:::.....</tspan><tspan fill="#475569">%++</tspan><tspan fill="#111827">@</tspan><tspan fill="#475569">%%+%%%</tspan><tspan fill="#64748B">:..</tspan><tspan fill="#475569">%++</tspan><tspan fill="#111827">##</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">::::::....:</tspan><tspan fill="#475569">%</tspan>       </text>
+    <text x="27" y="303.0" xml:space="preserve">   <tspan fill="#111827">#</tspan><tspan fill="#64748B">.::....</tspan><tspan fill="#475569">%%+%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">+%</tspan><tspan fill="#64748B">......</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">+++</tspan><tspan fill="#111827">@#</tspan><tspan fill="#475569">%%</tspan><tspan fill="#64748B">......::</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">##</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">#</tspan>      </text>
+    <text x="27" y="315.2" xml:space="preserve">  <tspan fill="#475569">%</tspan><tspan fill="#64748B">...:</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">..:</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">++%</tspan><tspan fill="#111827">@</tspan><tspan fill="#475569">%+</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%+%%%+</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">+%</tspan><tspan fill="#64748B">:..</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%++++</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">+++++++++</tspan><tspan fill="#111827">#</tspan>    </text>
+    <text x="27" y="327.4" xml:space="preserve"> <tspan fill="#111827">#</tspan><tspan fill="#64748B">.....</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">.</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">+++++%%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">++</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">++%</tspan><tspan fill="#111827">@</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">.....</tspan><tspan fill="#475569">%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">+++++%+++++++++%</tspan>  </text>
+    <text x="27" y="339.6" xml:space="preserve"><tspan fill="#111827">#</tspan><tspan fill="#64748B">......</tspan><tspan fill="#111827">#@#</tspan><tspan fill="#475569">++%+++++</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">+%%</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">.......:</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%++%+++++++++++</tspan><tspan fill="#111827">#</tspan> </text>
+    <text x="27" y="351.8" xml:space="preserve"><tspan fill="#64748B">.....</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">+++</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">++++++++++++</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">........:</tspan><tspan fill="#111827">#@</tspan><tspan fill="#475569">%+%%+++++++++</tspan><tspan fill="#111827">#</tspan> </text>
+    <text x="27" y="364.0" xml:space="preserve"><tspan fill="#64748B">.</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%%%</tspan><tspan fill="#64748B">.</tspan><tspan fill="#475569">%%+++%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">+++++++++++</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">.....::::...</tspan><tspan fill="#475569">%%</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%%%++++++</tspan>  </text>
+    <text x="27" y="376.2" xml:space="preserve"><tspan fill="#64748B">.</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">.:...</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">++++%+%++++++++++</tspan><tspan fill="#111827">#</tspan><tspan fill="#64748B">..:</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:........</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">+%++++%++</tspan><tspan fill="#111827">#</tspan>  </text>
+    <text x="27" y="388.4" xml:space="preserve"><tspan fill="#64748B">..</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">...</tspan><tspan fill="#475569">%%+++++++++++++++++</tspan><tspan fill="#111827">@</tspan><tspan fill="#64748B">:</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:..........</tspan><tspan fill="#475569">%%%+%+++++</tspan><tspan fill="#111827">#</tspan>  </text>
+    <text x="27" y="400.6" xml:space="preserve"><tspan fill="#64748B">..</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">..:</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">++++%++++++++++++%</tspan><tspan fill="#111827">@</tspan><tspan fill="#475569">%</tspan><tspan fill="#64748B">:::......:</tspan><tspan fill="#111827">##</tspan><tspan fill="#475569">++</tspan><tspan fill="#111827">#</tspan><tspan fill="#475569">%++++++</tspan><tspan fill="#111827">#</tspan>  </text>
+    </g>
+
+    <!-- Right pane: slant ASCII wordmark -->
+    <g class="mono wordmark">
+    <text x="422" y="58.0" fill="#1F2328" xml:space="preserve">    <tspan fill="#0088E8">__ __</tspan>  __                         <tspan fill="#0088E8">_</tspan>      </text>
+    <text x="422" y="70.6" fill="#1F2328" xml:space="preserve">   <tspan fill="#0088E8">/ //_/</tspan> / /_   __  __ _____ ____ _ <tspan fill="#0088E8">(_)</tspan> ___ </text>
+    <text x="422" y="83.2" fill="#1F2328" xml:space="preserve">  <tspan fill="#0088E8">/ ,&lt; </tspan>  / __ \ / / / // ___// __ `// / / _ \ </text>
+    <text x="422" y="95.8" fill="#1F2328" xml:space="preserve"> <tspan fill="#0088E8">/ /| |</tspan> / / / // /_/ // /   / /_/ // / /  __/</text>
+    <text x="422" y="108.4" fill="#1F2328" xml:space="preserve"><tspan fill="#0088E8">/_/ |_|</tspan>/_/ /_/ \__,_//_/    \__,_//_/  \___/ </text>
+    </g>
+    <rect x="816" y="47" width="80" height="19" rx="2" fill="#E6F4FE" stroke="#0088E8" stroke-width="0.8"/>
+    <text x="856" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0088E8" letter-spacing="0.8">SYS // DEV</text>
+
+    <text x="422" y="131" class="mono sub" xml:space="preserve"><tspan fill="#0088E8">//</tspan> <tspan fill="#57606A">native tools · runtime porting · mobile graphics pipelines</tspan></text>
+
+    <!-- Section 01: Environment -->
+    <text x="422" y="164" class="mono section" xml:space="preserve"><tspan fill="#0088E8">01 //</tspan> <tspan fill="#8C959F">ENVIRONMENT</tspan></text>
+    <g class="mono spec">
+    <text x="422" y="184.0" xml:space="preserve"><tspan fill="#0088E8">targets</tspan><tspan fill="#8C959F"> ...................... </tspan><tspan fill="#1F2328">Android ARM64 · iOS · Win · Linux</tspan></text>
+    <text x="422" y="202.5" xml:space="preserve"><tspan fill="#0088E8">languages</tspan><tspan fill="#8C959F"> ................. </tspan><tspan fill="#1F2328">Rust · C# · C/C++ · TS · Kotlin · Py</tspan></text>
+    <text x="422" y="221.0" xml:space="preserve"><tspan fill="#0088E8">runtimes</tspan><tspan fill="#8C959F"> .................... </tspan><tspan fill="#1F2328">CoreCLR 11 · SDL3 · MonoMod · egui</tspan></text>
+    <text x="422" y="239.5" xml:space="preserve"><tspan fill="#0088E8">graphics</tspan><tspan fill="#8C959F"> ................. </tspan><tspan fill="#1F2328">Vulkan (DXVK) · Metal · GL4ES · FNA3D</tspan></text>
+    <text x="422" y="258.0" xml:space="preserve"><tspan fill="#0088E8">edge.infra</tspan><tspan fill="#8C959F"> ........................ </tspan><tspan fill="#1F2328">Cloudflare Workers · D1 · R2</tspan></text>
+    <text x="422" y="276.5" xml:space="preserve"><tspan fill="#0088E8">flagships</tspan><tspan fill="#8C959F"> ................. </tspan><tspan fill="#1F2328">BlazingDL · tML-Pocket (Android/iOS)</tspan></text>
+    </g>
+
+    <!-- Section 02: Live Telemetry -->
+    <text x="422" y="313" class="mono section" xml:space="preserve"><tspan fill="#0088E8">02 //</tspan> <tspan fill="#8C959F">LIVE TELEMETRY</tspan></text>
+    <g class="mono spec">
+    <text x="422" y="332.0" xml:space="preserve"><tspan fill="#0088E8">contributions</tspan><tspan fill="#8C959F"> ............................. </tspan><tspan fill="#00A5FF" font-weight="600">686 (past 12 months)</tspan></text>
+    <text x="422" y="351.0" xml:space="preserve"><tspan fill="#0088E8">merged.prs</tspan><tspan fill="#8C959F"> .......................... </tspan><tspan fill="#1F2328">90 across 8 upstream repos</tspan></text>
+    <text x="422" y="370.0" xml:space="preserve"><tspan fill="#0088E8">repositories</tspan><tspan fill="#8C959F"> .................. </tspan><tspan fill="#1F2328">14 public (6 original · 8 forks)</tspan></text>
+    <text x="422" y="389.0" xml:space="preserve"><tspan fill="#0088E8">top.upstream</tspan><tspan fill="#8C959F"> ....... </tspan><tspan fill="#1F2328">FireworkSky/tML-Pocket-Launcher (255 stars)</tspan></text>
+    </g>
+
+    <!-- Bottom status bar -->
+    <text x="22" y="443" class="mono chrome" xml:space="preserve"><tspan fill="#0088E8" font-weight="700">❯</tspan> <tspan fill="#57606A">neofetch --khuraie --live</tspan> <tspan fill="#0088E8" class="blink">█</tspan></text>
+    <text x="728" y="443" text-anchor="end" class="mono chrome" fill="#8C959F">SYNCED 2026-12-27</text>
+    <rect x="744" y="434" width="18" height="8" rx="1" fill="#0088E8"/>
+    <rect x="768" y="434" width="18" height="8" rx="1" fill="#38BDF8"/>
+    <rect x="792" y="434" width="18" height="8" rx="1" fill="#1F2328"/>
+    <rect x="816" y="434" width="18" height="8" rx="1" fill="#6E7781"/>
+    <rect x="840" y="434" width="18" height="8" rx="1" fill="#D0D7DE"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="919" height="455" rx="6" ry="6" fill="none" stroke="#D0D7DE" stroke-width="1"/>
+</svg>
